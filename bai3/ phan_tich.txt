@@ -1,0 +1,19 @@
+
+### Input:
+    - withdraw(amount, otp)
+    - transfer(toUser, amount, otp)
+
+### Output
+- Nếu OTP hợp lệ:
+    - Trả về kết quả thành công.
+
+- Nếu OTP không hợp lệ hoặc rỗng:
+    - Trả về thông báo lỗi.
+
+
+dùng Custom Annotation để đánh dấu hàm cần bảo mật lại tối ưu hơn việc dùng Pointcut quét theo tên hàm thông thường vì:
+1. Tách biệt rõ ràng
+2. Dễ mở rộng
+3. Dễ bảo trì
+4. Giảm copy-paste
+5. Đúng tinh thần AOP
